@@ -1,0 +1,1 @@
+Pentru header, in meniu, la hover e ok sa punem underline sau putem gasi ceva mai sugestiv?
